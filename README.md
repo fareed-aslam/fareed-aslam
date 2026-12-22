@@ -60,13 +60,6 @@ Open to: full-stack engineering roles, freelance builds, and technical collabora
 
 ---
 
-### GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fareed-aslam&show_icons=true&bg_color=0D1117&title_color=00FFFF&icon_color=00FFFF&text_color=C9D1D9&border_color=30363D&hide_border=false" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fareed-aslam&layout=compact&bg_color=0D1117&title_color=00FFFF&text_color=C9D1D9&border_color=30363D&hide_border=false" height="165" alt="Top Languages" />
-</div>
-
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=fareed-aslam&bg_color=0D1117&color=00FFFF&line=00FFFF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity Graph" />
 </div>
