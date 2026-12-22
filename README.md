@@ -1,80 +1,41 @@
+# Muhammad Fareed
 
-<!-- 👁️ Profile Views Counter -->
-<p align="right">
-  <img
-    src="https://hits.sh/github.com/fareed-aslam/hits.svg?extraCount=12302&label=Profile+Views&color=00FFFF&style=flat-square"
-    alt="Profile Views"
-  />
-</p>
-<div align="center">
+Full Stack Developer • AI/ML • DevOps  
+*Thoughtful interfaces, engineered to last.*
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:FD321C,100:FF8A00&height=210&section=header&text=Fareed%20Mughal&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20DevOps&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Fareed Mughal Header Banner" />
-
-<p align="center">
-  <em>Thoughtful interfaces, engineered to last.</em>
-</p>
-
-<!-- Social & Contact Badges -->
-<p align="center">
-  <a href="https://dev-fareed.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-dev--fareed.vercel.app-FD321C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/fareed-m/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-fareed--m-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mfareedmughalinfo@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mfareedmughalinfo%40gmail.com-121212?style=for-the-badge&logo=gmail&logoColor=FF8A00" alt="Email" />
-  </a>
-</p>
-
-</div>
+[Portfolio](https://dev-fareed.vercel.app) · [LinkedIn](https://www.linkedin.com/in/fareed-m/) · [Email](mailto:mfareedmughalinfo@gmail.com)
 
 ---
 
-### About Me
+## About Me
 
-I'm **Muhammad Fareed**, a **Full Stack Developer** and **Computer Science student at FAST NUCES (Karachi)** building scalable web applications, AI-powered products, and clean backend systems.
+I'm **Muhammad Fareed**, a Full Stack Developer and Computer Science student at FAST-NUCES (Karachi) building scalable web applications, AI-powered products, and clean backend systems.
 
 - Building full-stack products with **Next.js, React, TypeScript, Node.js, ASP.NET Core, and Python**
-- Exploring **applied AI/ML (RAG pipelines, multimodal tools, computer vision)** and **cloud/DevOps workflows**
-- Focused on clean architecture, fast interfaces, and shipping software that holds up in production
+- Exploring **applied AI/ML** (RAG pipelines, multimodal tools, computer vision) and **cloud/DevOps workflows**
+- Focused on clean architecture, fast interfaces, and shipping reliable software
 - Open to **full-stack engineering roles, freelance builds, and technical collaborations**
 
 ---
 
-### Tech Stack
+## Tech Stack
 
-<div align="center">
-
-**Frontend & UI**  
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css&theme=dark" alt="Frontend Stack" />
-
-**Backend & Databases**  
-<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,cs,python,postgres,mongodb,mysql,prisma,redis&theme=dark" alt="Backend and Databases" />
-
-**Cloud, DevOps & Tooling**  
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,git,github,vercel,linux&theme=dark" alt="Cloud and DevOps" />
-
-</div>
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Redux, Tailwind CSS, HTML, CSS
+- **Backend & Databases:** Node.js, Express, ASP.NET Core, C#, Python, PostgreSQL, MongoDB, MySQL, Prisma, Redis
+- **Cloud & DevOps:** AWS, Docker, Kubernetes, Terraform, Git, GitHub, Vercel, Linux
 
 ---
 
-### Featured Projects
+## Featured Projects
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Dziner.ai** | AI mobile UI studio turning plain-English concepts into multi-screen interactive canvases with exportable code. | `Next.js` `TypeScript` `Tailwind` `AI` | [Live](https://dzinerai.vercel.app) · [Repo](https://github.com/FareedMughall/dziner.ai) |
-| **AI Voicer** | Multilingual AI speech synthesis and custom voice cloning studio powered by serverless GPU workers. | `Next.js` `Python` `Modal` | [Live](https://ai-voicer.vercel.app) · [Repo](https://github.com/FareedMughall/AI-VoiceR-Project) |
-| **Meet Bot AI** | Meeting intelligence workspace with transcripts, structured summaries, action items, and RAG search. | `Next.js` `RAG` `PostgreSQL` | [Live](https://meet-bot-ai.vercel.app) |
-| **Financer** | AI-assisted personal finance tracker with automated receipt OCR, budgeting, and spending insights. | `Next.js` `React` `AI OCR` | [Live](https://financer-khaki.vercel.app) |
-| **ResumiGo** | Guided ATS-friendly résumé builder with live split preview and print-ready PDF exports. | `React` `TypeScript` `PDF` | [Live](https://resumigo-frontend.onrender.com) · [Repo](https://github.com/FareedMughall/ResumiGo-project) |
-| **Royal Eshtate** | Property discovery platform with responsive buy/rent search and multi-dimensional filtering. | `Next.js` `TypeScript` `Tailwind` | [Live](https://royal-eshtate.vercel.app) |
-| **Al Fatah Dental** | Production web platform for a Karachi dental clinic covering treatments and patient enquiries. | `React` `TanStack Query` `ShadCN UI` | [Live](https://www.alfatahdentalcare.com) |
-| **Grocria** | Full-stack MERN grocery commerce storefront with persistent cart, Stripe checkout, and seller dashboard. | `MongoDB` `Express` `React` `Stripe` | [Live](https://frontend-grocria.vercel.app) |
-| **Karachi Traffic Vehicle Detection** | Computer vision pipeline for detecting and analyzing vehicles in Karachi traffic footage. | `Python` `Computer Vision` `ML` | [Repo](https://github.com/FareedMughall/Karachi-Traffic-Vehicle-Detection) |
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8A00,50:FD321C,100:0A0A0A&height=110&section=footer" width="100%" alt="Footer Wave" />
-</div>
+| **Dziner.ai** | AI mobile UI studio turning plain-English concepts into multi-screen interactive canvases with exportable code. | Next.js, TypeScript, Tailwind, AI | [Live](https://dzinerai.vercel.app) · [Repo](https://github.com/fareed-aslam/dziner.ai) |
+| **AI Voicer** | Multilingual AI speech synthesis and custom voice cloning studio powered by serverless GPU workers. | Next.js, Python, Modal | [Live](https://ai-voicer.vercel.app) · [Repo](https://github.com/fareed-aslam/AI-VoiceR-Project) |
+| **Meet Bot AI** | Meeting intelligence workspace with transcripts, structured summaries, action items, and RAG search. | Next.js, RAG, PostgreSQL | [Live](https://meet-bot-ai.vercel.app) |
+| **Financer** | AI-assisted personal finance tracker with automated receipt OCR, budgeting, and spending insights. | Next.js, React, AI OCR | [Live](https://financer-khaki.vercel.app) |
+| **ResumiGo** | Guided ATS-friendly résumé builder with live split preview and print-ready PDF exports. | React, TypeScript, PDF | [Live](https://resumigo-frontend.onrender.com) · [Repo](https://github.com/fareed-aslam/ResumiGo-project) |
+| **Royal Eshtate** | Property discovery platform with responsive buy/rent search and multi-dimensional filtering. | Next.js, TypeScript, Tailwind | [Live](https://royal-eshtate.vercel.app) |
+| **Al Fatah Dental** | Production web platform for a Karachi dental clinic covering treatments and patient enquiries. | React, TanStack Query, ShadCN UI | [Live](https://www.alfatahdentalcare.com) |
+| **Grocria** | Full-stack MERN grocery commerce storefront with persistent cart, Stripe checkout, and seller dashboard. | MongoDB, Express, React, Stripe | [Live](https://frontend-grocria.vercel.app) |
+| **Karachi Traffic Vehicle Detection** | Computer vision pipeline for detecting and analyzing vehicles in Karachi traffic footage. | Python, Computer Vision, ML | [Repo](https://github.com/fareed-aslam/Karachi-Traffic-Vehicle-Detection) |
