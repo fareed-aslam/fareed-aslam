@@ -23,7 +23,7 @@
   </p>
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
 
 ```bash
 $ whoami
@@ -69,4 +69,8 @@ Open to: full-stack engineering roles, freelance builds, and technical collabora
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=fareed-aslam&bg_color=0D1117&color=00FFFF&line=00FFFF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:008B8B,100:00FFFF&height=100&section=footer&animation=twinkling" width="100%" alt="Animated Footer Wave" />
 </div>
