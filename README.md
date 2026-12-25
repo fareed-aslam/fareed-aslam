@@ -7,12 +7,12 @@
 
 <div align="center">
   <a href="https://dev-fareed.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=680&lines=Hey%2C+I'm+Muhammad+Fareed;Full+Stack+Developer+%E2%80%A2+AI%2FML+%E2%80%A2+DevOps;Thoughtful+interfaces%2C+engineered+to+last." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Muhammad+Fareed;Full+Stack+%28Next.js+%E2%80%A2+ASP.NET+Core%29+%E2%80%A2+AI%2FML+%E2%80%A2+Cloud;Thoughtful+systems%2C+engineered+to+scale." alt="Typing SVG" />
   </a>
 
   <h1>Muhammad Fareed</h1>
   <p>
-    <strong>Full-Stack &amp; Applied AI/ML Engineer</strong> · Computer Science @ <strong>FAST-NUCES, Karachi, Pakistan</strong><br />
+    <strong>Full-Stack, .NET &amp; Applied AI/ML Engineer</strong> · Cloud &amp; DevOps · CS @ <strong>FAST-NUCES, Karachi, Pakistan</strong><br />
     Also known online as <strong>Fareed Mughal</strong> · GitHub <code>@fareed-aslam</code>
   </p>
 
@@ -33,19 +33,22 @@
 
 ## About Me
 
-I am **Muhammad Fareed** (**Fareed Mughal** / `@fareed-aslam`), a Computer Science student at **FAST-NUCES (Karachi)** building production full-stack web applications, local-first computer vision systems, applied AI/ML (RAG, multimodal, agentic workflows), and cloud/DevOps pipelines.
+I am **Muhammad Fareed** (**Fareed Mughal** / `@fareed-aslam`), a Computer Science student at **FAST-NUCES (Karachi)** building scalable full-stack web apps, high-throughput **C# / ASP.NET Core Web APIs**, local-first computer vision &amp; applied AI/ML systems (RAG, multimodal, agentic workflows), and production **Cloud &amp; DevOps** architectures.
 
-- **Focus Areas:** Next.js, TypeScript, Python, Computer Vision (MediaPipe / YOLO), WebRTC, Agentic AI, RAG, PostgreSQL, Prisma, Docker & AWS.
-- **Open to:** Full-stack / AI engineering roles, research collaborations, and high-impact open-source builds.
+- **Backend &amp; APIs:** C#, ASP.NET Core Web API, .NET, Entity Framework / SQL Server / Oracle, Node.js, Express, PostgreSQL, Prisma, MongoDB, Redis
+- **Frontend &amp; Mobile:** Next.js, React, TypeScript, Tailwind CSS, React Native
+- **AI / ML &amp; Computer Vision:** Python, MediaPipe, YOLO, PyTorch/ONNX, RAG, Agentic AI, WebRTC
+- **Cloud &amp; DevOps:** AWS (Lambda, S3, EC2), Azure, Docker, Kubernetes, Terraform, Jenkins CI/CD, Linux
+- **Open to:** Full-Stack (.NET / Next.js), Cloud, and Applied AI engineering roles, freelance builds, and research collaborations.
 
 ---
 
 ## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,nodejs,express,dotnet,cs,python&theme=dark" alt="Core Stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,nextjs,tailwind,nodejs,express,python&theme=dark" alt="Core Languages and Frameworks" />
   <br />
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma,redis,aws,docker,kubernetes,terraform,git,linux&theme=dark" alt="Data and DevOps Stack" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma,redis,aws,azure,docker,kubernetes,terraform,jenkins,linux&theme=dark" alt="Databases, Cloud, and DevOps Stack" />
 </div>
 
 ---
@@ -64,6 +67,7 @@ I am **Muhammad Fareed** (**Fareed Mughal** / `@fareed-aslam`), a Computer Scien
 | **AI Voicer** | Multilingual speech synthesis and custom voice cloning studio powered by serverless GPU workers. | `Next.js` `Python` `Modal` | [Live](https://ai-voicer.vercel.app) · [Repo](https://github.com/fareed-aslam/AI-VoiceR-Project) |
 | **Meet Bot AI** | Open-source meeting intelligence workspace with transcripts, structured summaries, action items, and RAG search. | `Next.js` `RAG` `AWS Lambda` | [Live](https://meet-bot-ai.vercel.app) · [Repo](https://github.com/fareed-aslam/meet-bot-ai) |
 | **Karachi Traffic Detection** | YOLO-based computer vision pipeline detecting auto-rickshaws, buses, and motorcycles in Karachi traffic footage. | `Python` `YOLO` `CV` | [Repo](https://github.com/fareed-aslam/Karachi-Traffic-Vehicle-Detection) |
+| **ASP.NET Core &amp; C# Hub** | Structured C#, ASP.NET Core Web API, SQL, and backend engineering architecture notes &amp; labs. | `C#` `ASP.NET Core` `SQL` | [Repo](https://github.com/fareed-aslam/ASP-.NET-Core) |
 | **Financer (CI/CD)** | Personal finance tracker with AI receipt OCR and automated Jenkins CI/CD pipeline to Vercel. | `Next.js` `Jenkins` `AI OCR` | [Live](https://financer-khaki.vercel.app) · [Repo](https://github.com/fareed-aslam/CI-CD-Pipeline-Auto-Deploye-Financer-Project-on-Vercel) |
 | **ResumiGo** | Guided ATS-friendly résumé builder with live split preview and print-ready PDF exports. | `React` `Node.js` `PDF` | [Live](https://resumigo-frontend.onrender.com) · [Repo](https://github.com/fareed-aslam/ResumiGo-project) |
 | **Royal Eshtate** | Property discovery platform with responsive buy/rent search and multi-dimensional filtering. | `JS` `SCSS` `Fullstack` | [Live](https://royal-eshtate.vercel.app) · [Repo](https://github.com/fareed-aslam/RoyalEshtate-project) |
