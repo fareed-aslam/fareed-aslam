@@ -20,7 +20,7 @@
     <a href="https://dev-fareed.vercel.app" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-dev--fareed.vercel.app-0D1117?style=for-the-badge&logo=vercel&logoColor=00FFFF" alt="Portfolio" />
     </a>
-    <a href="https://www.linkedin.com/in/fareed-m/" target="_blank">
+    <a href="https://www.linkedin.com/in/fareed-mughal" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-Fareed_Mughal-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FFFF" alt="LinkedIn" />
     </a>
     <a href="mailto:mfareedmughalinfo@gmail.com">
