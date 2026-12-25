@@ -27,6 +27,17 @@
       <img src="https://img.shields.io/badge/Email-Contact_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=00FFFF" alt="Email" />
     </a>
   </p>
+  <p>
+    <a href="https://scholar.google.com/citations?user=OUjjNxkAAAAJ" target="_blank">
+      <img src="https://img.shields.io/badge/Google_Scholar-Muhammad_Fareed-0D1117?style=for-the-badge&logo=googlescholar&logoColor=00FFFF" alt="Google Scholar" />
+    </a>
+    <a href="https://orcid.org/0009-0008-1678-0634" target="_blank">
+      <img src="https://img.shields.io/badge/ORCID-0009--0008--1678--0634-0D1117?style=for-the-badge&logo=orcid&logoColor=A6CE39" alt="ORCID" />
+    </a>
+    <a href="https://www.researchgate.net/profile/Muhammad-Fareed-36" target="_blank">
+      <img src="https://img.shields.io/badge/ResearchGate-Muhammad_Fareed-0D1117?style=for-the-badge&logo=researchgate&logoColor=00CCBB" alt="ResearchGate" />
+    </a>
+  </p>
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
